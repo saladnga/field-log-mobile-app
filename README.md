@@ -1,4 +1,4 @@
-# Field Logs App — An Vu Hoang
+# Field Logs App (CS-4458) — An Vu Hoang
 
 Flutter mobile app for **field logs**: each entry has a **title**, **notes**, **GPS coordinates** (Geolocator), **weather** from [Open-Meteo](https://open-meteo.com/) (temperature, humidity, wind, etc.), and an optional **photo** stored in **Firebase Storage**. Data is cached in **SQLite** on device and synced to **Firebase Firestore** when online. **Firebase Auth** (email/password) protects access. **Provider** drives app state; theme (light/dark) is saved with **SharedPreferences**.
 
